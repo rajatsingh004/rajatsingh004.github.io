@@ -16,4 +16,4 @@ document.querySelectorAll(".scenario-button").forEach(button=>button.addEventLis
   flow.querySelectorAll(".flow-connector").forEach((line,index)=>{line.classList.remove("warn");if(scenario.links[index])line.classList.add(scenario.links[index]);});
 }));
 document.getElementById("year").textContent=new Date().getFullYear();
-if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});document.querySelectorAll(".work-card,.role,.capability-grid article").forEach(item=>{item.classList.add("fade-in");observer.observe(item);});}
+if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});document.querySelectorAll(".case-card,.role,.capability-grid article").forEach(item=>{item.classList.add("fade-in");observer.observe(item);});}
