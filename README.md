@@ -4,7 +4,7 @@ A responsive, single-page portfolio for DevOps, Platform Engineering, and SRE ro
 
 ## Preview
 
-Open `index.html` in a browser, or serve this folder with any static web server. Space Grotesk and IBM Plex Mono load from Google Fonts when online; system fallbacks are included.
+Open `index.html` in a browser, or serve this folder with any static web server. Project cards use aligned diagram panels with subtle CSS motion for delivery, access, and reliability flows. Motion is disabled for visitors who request reduced motion. Space Grotesk and IBM Plex Mono load from Google Fonts when online; system fallbacks are included.
 
 ## Contents
 
