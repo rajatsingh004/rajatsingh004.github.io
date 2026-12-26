@@ -1,10 +1,10 @@
 # Rajat Singh — engineering portfolio
 
-A responsive, single-page portfolio for DevOps, Platform Engineering, and SRE roles. It leads with an end-to-end ECS-to-EKS migration, followed by a sanitized CyberArk onboarding engagement and public engineering artifacts. Built with plain HTML, CSS, and JavaScript, with no build step or external runtime dependencies.
+A responsive, single-page portfolio for DevOps, Platform Engineering, and SRE roles. It leads with an end-to-end ECS-to-EKS migration and a sanitized CyberArk onboarding engagement, then features public engineering work including a private EKS/GitOps platform and a full-stack reliability lab. Built with plain HTML, CSS, and JavaScript, with no build step or external runtime dependencies.
 
 ## Preview
 
-Open `index.html` in a browser, or serve this folder with any static web server. Google Fonts load from Google Fonts when online; system fallbacks are included.
+Open `index.html` in a browser, or serve this folder with any static web server. Space Grotesk and IBM Plex Mono load from Google Fonts when online; system fallbacks are included.
 
 ## Contents
 
@@ -12,7 +12,7 @@ Open `index.html` in a browser, or serve this folder with any static web server.
 - `styles.css` — responsive layout and visual system
 - `script.js` — interactive release and incident scenarios, plus light reveal animation
 
-The project cards link to Getto, Kube-Work, Work-Work-Work, and Konkey artifacts. Professional client work is summarized without publishing client infrastructure or private onboarding material. The résumé link points to the Google Drive URL supplied for the portfolio.
+The project cards link to `cloud-chaos-craftsman`, `reliability-raccoon`, Getto, Kube-Work, Work-Work-Work, and Konkey. The EKS platform card reflects the repository's documented scope and links its adaptation lineage and verification caveats. The SRE platform card distinguishes documented SLO targets from measured results. Professional client work is summarized without publishing client infrastructure or private onboarding material. The résumé link points to the Google Drive URL supplied for the portfolio.
 
 ## Publish with GitHub Pages
 
